@@ -1,3 +1,6 @@
+
+raw
+Jugadores mundial 2026 · CSV
 jugador_id,nombre,posicion,pais,fecha_nacimiento,edad_al_inicio_2026,elegible_mejor_joven,partidos_clasificatoria,minutos_clasificatoria,goles_clasificatoria,asistencias_clasificatoria,tarjetas_amarillas,tarjetas_rojas,partidos_invicto,goles_recibidos_portero,paradas_portero,porcentaje_paradas,penales_atajados,club_actual,valor_mercado_millon_eur,puntuacion_golden_ball_aprox
 1,Kylian Mbappé,Delantero,Francia,20/12/1998,27,No,4,353,5,3,1,0,0,0,0,0,0,Real Madrid,250,92
 2,Antoine Griezmann,Delantero,Francia,21/03/1991,34,No,4,360,2,4,0,0,0,0,0,0,0,Atlético de Madrid,25,78
@@ -118,7 +121,7 @@ jugador_id,nombre,posicion,pais,fecha_nacimiento,edad_al_inicio_2026,elegible_me
 117,Blaž Kramer,Delantero,Eslovenia,27/05/1997,28,No,0,0,0,0,0,0,0,0,0,0,0,Utrecht,8,55
 118,Jordan Bayer,Mediocampista,Curazao,30/04/1998,27,No,10,750,2,4,1,0,0,0,0,0,0,Club Brugge,6,55
 119,Leandro Bacuna,Mediocampista,Curazao,21/08/1991,34,No,10,790,3,3,1,0,0,0,0,0,0,Birmingham City,2,52
-120,Tyronne Ebuehi,Defensa,Curazao,16/12/1995,30,No,10,820,0,2,2,0,0,0,0,0,0,0,Venezia,5,50
+120,Tyronne Ebuehi,Defensa,Curazao,16/12/1995,30,No,10,820,0,2,2,0,0,0,0,0,0,Venezia,5,50
 121,Chris Wood,Delantero,Nueva Zelanda,07/12/1991,34,No,6,480,9,3,1,0,0,0,0,0,0,Nottingham Forest,12,63
 122,Joe Bell,Mediocampista,Nueva Zelanda,15/04/1998,27,No,6,520,1,3,0,0,0,0,0,0,0,Columbus Crew,4,52
 123,Oliver Sail,Portero,Nueva Zelanda,23/04/1995,30,No,6,540,0,0,0,0,5,4,12,75.0,0,Nottingham Forest,4,55
@@ -130,7 +133,7 @@ jugador_id,nombre,posicion,pais,fecha_nacimiento,edad_al_inicio_2026,elegible_me
 129,Luis Mejía,Portero,Panamá,24/11/1996,29,No,10,900,0,0,0,0,6,9,28,75.7,0,Troyes,3,53
 130,Diego Alves,Portero,Curazao,08/06/1985,40,No,8,720,0,0,0,0,5,10,32,76.2,0,Independiente,1,45
 131,Carlos Coronel,Portero,Curazao,10/10/1996,29,No,5,450,0,0,0,0,3,6,20,76.9,0,Red Bulls New York,2,50
-132,Rúben Dias,Defensa,Portugal,14/05/1997,28,No,6,540,0,0,0,0,0,0,0,0,0,0,Manchester City,80,78
+132,Rúben Dias,Defensa,Portugal,14/05/1997,28,No,6,540,0,0,0,0,0,0,0,0,0,Manchester City,80,78
 133,Pedri González,Mediocampista,España,25/11/2002,23,Sí,5,450,2,5,1,0,0,0,0,0,0,Barcelona,120,83
 134,Ferran Torres,Delantero,España,29/02/2000,26,No,6,460,5,4,0,0,0,0,0,0,0,Barcelona,30,70
 135,Bukayo Saka,Extremo,Inglaterra,05/09/2001,24,No,5,440,4,5,0,0,0,0,0,0,0,Arsenal,160,82
